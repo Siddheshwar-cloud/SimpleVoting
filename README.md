@@ -983,7 +983,7 @@ Contributions welcome! Ideas for enhancements:
 MIT License - see [LICENSE](LICENSE) file
 
 ```
-Copyright (c) 2024 Sidheshwar Yengudle
+Copyright (c) 2025 Sidheshwar Yengudle
 ```
 
 ---
