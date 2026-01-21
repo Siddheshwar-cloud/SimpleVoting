@@ -13,7 +13,7 @@
   <h3>A transparent on-chain voting system for decentralized decision-making</h3>
   <p>Create proposals, vote democratically, and track results immutably on blockchain</p>
   
-  <br>
+  <br> 
   
   <a href="#overview">Overview</a> •
   <a href="#features">Features</a> •
