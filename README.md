@@ -9,7 +9,7 @@
   <a href="https://ethereum.org/"><img src="https://img.shields.io/badge/Ethereum-Blockchain-627EEA?style=for-the-badge&logo=ethereum" alt="Ethereum"></a>
 </div>
 
-<div align="center">
+<div align="center"> 
   <h3>A transparent on-chain voting system for decentralized decision-making</h3>
   <p>Create proposals, vote democratically, and track results immutably on blockchain</p>
   
